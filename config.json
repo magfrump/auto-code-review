@@ -1,0 +1,10 @@
+{
+  "review_models": [
+    "anthropic/claude-sonnet-4-6",
+    "gemini/gemini-3-flash-preview"
+  ],
+  "synthesis_model": "anthropic/claude-sonnet-4-6",
+  "temperature": 0.1,
+  "max_tokens": 4096,
+  "ollama_api_base": "http://localhost:11434"
+}
